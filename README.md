@@ -1,17 +1,22 @@
-### Oi, eu sou o Bruno 👋
+### Hi, I'm Bruno 👋
 
-Desenvolvedor em São Paulo, com base em Análise e Desenvolvimento de Sistemas no **Instituto Federal de São Paulo (IFSP)**. Construo e publico aplicações completas com **JavaScript, TypeScript, React, Node.js e Python**, e entrego resultado testado: cada projeto sai com testes, revisão de código e uso real.
+Software developer in São Paulo. I've been writing code since 2020, when I studied Systems
+Analysis & Development at IFSP. After five years next to engineering teams (QA at BairesDev,
+IT support at Concentrix, product operations at Revolut), I now build and ship my own software.
 
-**Projetos**
+**Some of what's here**
 
-| Projeto | O que é | Stack |
+| Project | What it is | Stack |
 |---|---|---|
-| [lead-hunter](https://github.com/banzaki/lead-hunter) | Acha negócios que precisam de site em qualquer cidade do Brasil, dá nota e agenda os contatos do dia. Usado em venda real. 84 testes. | Python, SQLite, dados abertos |
-| [warzil](https://github.com/banzaki/warzil) | Jogo satírico de estratégia em tempo real, de 2 a 4 jogadores, com servidor autoritativo. No ar em [warzil.com.br](https://warzil.com.br). | React, Cloudflare Workers, Durable Objects |
-| [stoic-oracle](https://github.com/banzaki/stoic-oracle) | Conversa com Marco Aurélio, Sêneca e Epicteto, com citações das próprias obras. | Next.js, TypeScript, API do Claude |
-| [caderno-de-leitura](https://github.com/banzaki/caderno-de-leitura) | App local de leitura com leitor de PDF/EPUB e notas. 39 testes. | Node.js, SQLite |
-| [porteiro](https://github.com/banzaki/porteiro) | Extensão de navegador que bloqueia distrações e pede o motivo antes de abrir. | JavaScript, Manifest V3 |
+| [lead-hunter](https://github.com/banzaki/lead-hunter) | Finds local businesses that need a website, scores them and plans the day's contacts. 84 tests. | Python, SQLite, open map data |
+| [great-battles](https://github.com/banzaki/great-battles) | Interactive map of 358 battles with animated army diagrams. [Live](https://banzaki.github.io/great-battles/) | JavaScript, Leaflet, SVG |
+| [warzil](https://github.com/banzaki/warzil) | Satirical strategy game on the map of Brazil, online for 2–4 players. [Live](https://warzil.com.br) | React, Cloudflare Workers |
+| [stoic-oracle](https://github.com/banzaki/stoic-oracle) | Talk with three Stoic philosophers, every quotation traced to its source. [Live](https://stoic-oracle-eosin.vercel.app) | Next.js, TypeScript, Redis |
+| [porteiro](https://github.com/banzaki/porteiro) | Browser extension that asks why before it opens a distracting site. | JavaScript, Manifest V3 |
+| [caderno-de-leitura](https://github.com/banzaki/caderno-de-leitura) | Local reading app with a PDF/EPUB reader where highlights become notes. 39 tests. | Node.js, SQLite |
 
-**Como eu trabalho:** especificação com critério de pronto → implementação → testes → revisão → commits pequenos, com as ferramentas mais atuais de desenvolvimento. Segredos fora do código e ação irreversível só com aprovação.
+More on the portfolio: sobrou, mapa-de-lotes, mimoverso, job-sniper.
 
-[LinkedIn](https://linkedin.com/in/brunoqueiroz2024) · [warzil.com.br](https://warzil.com.br)
+**Stack:** JavaScript · TypeScript · Python · React · Next.js · Node.js · SQL/SQLite · Cloudflare Workers
+
+[Portfolio](https://banzaki.github.io) · [LinkedIn](https://linkedin.com/in/brunoqueiroz2024) · qbbruno@gmail.com
